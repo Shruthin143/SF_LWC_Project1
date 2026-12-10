@@ -2,20 +2,20 @@
     <div class="app">
         <div class="box">    
             <h1>BMI Calculator</h1>    
-            <form>
+            <form onsubmit={submitHandler}>
                 <div class="slds-form-element slds-var-m-bottom_medium">
                     <label class="slds-form-element__label slds-text-title_bold" for="text-input-height">Height(cms)</label>
                     <div class="slds-form-element__control">
-                    <input id="text-input-height" placeholder="Enter your height" min="0" required type="number" class="slds-input" />
+                    <input id="text-input-height" placeholder="Enter your height" min="0" required type="number" name="height" value={height} class="slds-input" onchange={inputHandler} />
                     </div>
                 </div>
                 <div class="slds-form-element slds-var-m-bottom_medium">
                     <label class="slds-form-element__label slds-text-title_bold" for="text-input-weight">Weight(kgs)</label>
                     <div class="slds-form-element__control">
-                    <input id="text-input-weight" placeholder="Enter your weight" min="0" required type="number" class="slds-input" />
+                    <input id="text-input-weight" placeholder="Enter your weight" min="0" required type="number" name="weight" value={weight}  class="slds-input" onchange={inputHandler} />
                     </div>
                 </div>
-                <button class="slds-button slds-button_neutral slds-button_stretch slds-var-m-bottom_large custom-button" type="submit">Calculate BMI</button>
+                <button class="slds-button slds-button_neutral slds-button_stretch slds-var-m-bottom_large custom-button" type="submit" >Calculate BMI</button>
             </form>
             <div class="info-wrapper">
                 <h2>What your BMI Means</h2>
