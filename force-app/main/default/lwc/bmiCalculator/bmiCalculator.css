@@ -45,3 +45,22 @@ h2{
     font-size: 26px;
     color: var(--light-pink);
 }
+
+label{
+  font-size: 20px;
+  color: white;
+}
+
+input{
+  color: var(--dull-blue);
+  padding: 8px;
+  font-size: 16px;
+}
+
+.custom-button{
+  font-size: var(--size-16);
+  padding: var(--size-12);
+  background: var(--light-pink);
+  color: white;
+  border-color: var(--light-pink);
+}
