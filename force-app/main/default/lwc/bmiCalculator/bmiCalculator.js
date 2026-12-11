@@ -41,4 +41,11 @@ export default class BmiCalculator extends LightningElement {
     console.log("your bmi is" + this.result)
   }
 
+  recalculateHandler(){
+      this.height= '';
+      this.weight = '';
+      this.bmiValue = '';
+      this.result ='';
+  }
+
 }
